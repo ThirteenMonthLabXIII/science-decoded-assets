@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Scientific workflow from representative spinel oxides through DFT descriptors and machine-learning screening to experimental catalyst validation">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4e8bd8"/><stop offset="1" stop-color="#183f78"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5cc6c2"/><stop offset="1" stop-color="#167b83"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe28a"/><stop offset="1" stop-color="#d99a24"/></linearGradient>
+ <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9c8b"/><stop offset="1" stop-color="#d95c56"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#173b66" flood-opacity=".10"/></filter>
+ <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11" fill="none" stroke="#4b82c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+ <g id="octa"><path d="M0 -42 L42 0 L0 42 L-42 0 Z" fill="url(#blue)" stroke="#173f78" stroke-width="2"/><path d="M0 -42 L0 0 L42 0 Z" fill="#8bb6e8" opacity=".9"/><path d="M0 0 L0 42 L-42 0 Z" fill="#244f8a" opacity=".85"/><circle cx="0" cy="-42" r="7" fill="#f18c82"/><circle cx="42" cy="0" r="7" fill="#f18c82"/><circle cx="0" cy="42" r="7" fill="#f18c82"/><circle cx="-42" cy="0" r="7" fill="#f18c82"/></g>
+ <g id="tetra"><path d="M0 -34 L36 28 L-36 28 Z" fill="url(#teal)" stroke="#126c76" stroke-width="2"/><path d="M0 -34 L0 28 L36 28 Z" fill="#91ddd5" opacity=".7"/><circle cx="0" cy="-34" r="6" fill="#f18c82"/><circle cx="36" cy="28" r="6" fill="#f18c82"/><circle cx="-36" cy="28" r="6" fill="#f18c82"/></g>
+</defs>
+<rect width="1600" height="900" rx="32" fill="url(#bg)"/>
+<path d="M0 115 C280 35 480 155 780 95 S1320 35 1600 120" fill="none" stroke="#dbe8f6" stroke-width="3"/>
+<g opacity=".55" fill="#d6e4f4"><circle cx="90" cy="770" r="7"/><circle cx="1500" cy="160" r="9"/><circle cx="1460" cy="760" r="6"/><circle cx="240" cy="150" r="5"/><circle cx="820" cy="790" r="5"/></g>
+<!-- cards -->
+<g filter="url(#shadow)">
+ <rect x="48" y="205" width="258" height="470" rx="28" fill="#fff" stroke="#dce8f5" stroke-width="2"/>
+ <rect x="361" y="205" width="258" height="470" rx="28" fill="#fff" stroke="#dce8f5" stroke-width="2"/>
+ <rect x="674" y="205" width="258" height="470" rx="28" fill="#fff" stroke="#dce8f5" stroke-width="2"/>
+ <rect x="987" y="205" width="258" height="470" rx="28" fill="#fff" stroke="#dce8f5" stroke-width="2"/>
+ <rect x="1300" y="205" width="252" height="470" rx="28" fill="#fff" stroke="#dce8f5" stroke-width="2"/>
+</g>
+<!-- connecting arrows -->
+<path d="M309 438 C330 438 338 438 355 438" stroke="#4b82c3" stroke-width="7" fill="none" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M622 438 C643 438 651 438 668 438" stroke="#4b82c3" stroke-width="7" fill="none" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M935 438 C956 438 964 438 981 438" stroke="#4b82c3" stroke-width="7" fill="none" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1248 438 C1269 438 1277 438 1294 438" stroke="#4b82c3" stroke-width="7" fill="none" stroke-linecap="round" marker-end="url(#arrow)"/>
+<!-- card 1: spinel library -->
+<g transform="translate(177 415)">
+ <circle cx="0" cy="0" r="94" fill="#eef5fd"/>
+ <use href="#octa" transform="translate(-43 -30) scale(.68)"/>
+ <use href="#tetra" transform="translate(42 -38) scale(.76)"/>
+ <use href="#octa" transform="translate(42 48) scale(.57)"/>
+ <use href="#tetra" transform="translate(-48 54) scale(.55)"/>
+ <circle cx="0" cy="0" r="12" fill="url(#gold)" stroke="#d49a31" stroke-width="2"/>
+ <g fill="#d7e7f8" stroke="#8db3dc" stroke-width="2">
+  <circle cx="-116" cy="-120" r="7"/><circle cx="-90" cy="-130" r="7"/><circle cx="-64" cy="-120" r="7"/>
+  <circle cx="-116" cy="-94" r="7"/><circle cx="-90" cy="-94" r="7"/><circle cx="-64" cy="-94" r="7"/>
+  <circle cx="66" cy="-125" r="7"/><circle cx="92" cy="-125" r="7"/><circle cx="118" cy="-125" r="7"/>
+  <circle cx="66" cy="-99" r="7"/><circle cx="92" cy="-99" r="7"/><circle cx="118" cy="-99" r="7"/>
+ </g>
+</g>
+<!-- card 2: DFT surface and adsorbate -->
+<g transform="translate(490 430)">
+ <circle cx="0" cy="0" r="96" fill="#f0f7fb"/>
+ <path d="M-78 42 L-44 16 L-10 42 L24 16 L58 42 L78 26" fill="none" stroke="#3f6f9f" stroke-width="8" stroke-linecap="round"/>
+ <g fill="#4e8bd8" stroke="#1f4f85" stroke-width="2">
+  <circle cx="-72" cy="48" r="14"/><circle cx="-38" cy="20" r="14"/><circle cx="-4" cy="48" r="14"/><circle cx="30" cy="20" r="14"/><circle cx="64" cy="48" r="14"/>
+ </g>
+ <g fill="#f18c82"><circle cx="-55" cy="34" r="7"/><circle cx="-21" cy="34" r="7"/><circle cx="13" cy="34" r="7"/><circle cx="47" cy="34" r="7"/></g>
+ <path d="M-62 -42 C-35 -80 -3 -80 22 -52 S59 -26 72 -44" fill="none" stroke="#d79b2d" stroke-width="8" stroke-linecap="round"/>
+ <g fill="url(#gold)" stroke="#c88a22" stroke-width="2"><circle cx="-62" cy="-42" r="13"/><circle cx="-34" cy="-65" r="13"/><circle cx="-5" cy="-67" r="13"/><circle cx="23" cy="-50" r="13"/><circle cx="50" cy="-37" r="13"/></g>
+ <path d="M-8 -22 C-2 -4 8 0 22 8" fill="none" stroke="#21a6a1" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+ <path d="M-90 70 C-55 88 55 88 90 70" fill="none" stroke="#b5cde6" stroke-width="3"/>
+</g>
+<!-- card 3: cooperative descriptors -->
+<g transform="translate(803 435)">
+ <circle cx="0" cy="0" r="96" fill="#f2f7fc"/>
+ <circle cx="-39" cy="-12" r="56" fill="#fff" stroke="#d7e5f3" stroke-width="9"/>
+ <circle cx="39" cy="-12" r="56" fill="#fff" stroke="#d7e5f3" stroke-width="9"/>
+ <path d="M-76 -42 A43 43 0 0 1 -7 -42" fill="none" stroke="#4e8bd8" stroke-width="9" stroke-linecap="round"/>
+ <path d="M8 -42 A43 43 0 0 1 76 -42" fill="none" stroke="#20a39e" stroke-width="9" stroke-linecap="round"/>
+ <path d="M-39 -12 L-18 -50" stroke="#1d4d83" stroke-width="7" stroke-linecap="round"/>
+ <path d="M39 -12 L60 -50" stroke="#147e83" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="-39" cy="-12" r="9" fill="#1d4d83"/><circle cx="39" cy="-12" r="9" fill="#147e83"/>
+ <path d="M-76 58 Q0 112 76 58" fill="none" stroke="#d7e5f3" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="0" cy="70" r="13" fill="url(#gold)" stroke="#c88a22" stroke-width="2"/>
+</g>
+<!-- card 4: ML tree and screening dots -->
+<g transform="translate(1116 430)">
+ <circle cx="0" cy="0" r="96" fill="#f1f6fc"/>
+ <g stroke="#6b92c2" stroke-width="6" fill="none" stroke-linecap="round">
+  <path d="M0 -58 L-48 -12 L-73 36 M0 -58 L48 -12 L73 36 M-48 -12 L-18 34 M48 -12 L18 34"/>
+ </g>
+ <g fill="#fff" stroke="#477db7" stroke-width="5"><circle cx="0" cy="-58" r="16"/><circle cx="-48" cy="-12" r="14"/><circle cx="48" cy="-12" r="14"/><circle cx="-73" cy="36" r="12"/><circle cx="-18" cy="34" r="12"/><circle cx="18" cy="34" r="12"/><circle cx="73" cy="36" r="12"/></g>
+ <g fill="#c9dced" stroke="#8eb1d4" stroke-width="2">
+  <circle cx="-70" cy="75" r="6"/><circle cx="-48" cy="75" r="6"/><circle cx="-26" cy="75" r="6"/><circle cx="-4" cy="75" r="6"/><circle cx="18" cy="75" r="6"/><circle cx="40" cy="75" r="6"/><circle cx="62" cy="75" r="6"/>
+  <circle cx="-70" cy="96" r="6"/><circle cx="-48" cy="96" r="6"/><circle cx="-26" cy="96" r="6"/><circle cx="-4" cy="96" r="6"/><circle cx="18" cy="96" r="6"/><circle cx="40" cy="96" r="6"/><circle cx="62" cy="96" r="6"/>
+ </g>
+ <g fill="#e2a53c"><circle cx="-26" cy="75" r="7"/><circle cx="40" cy="96" r="7"/><circle cx="62" cy="75" r="7"/></g>
+</g>
+<!-- card 5: candidates + cell validation -->
+<g transform="translate(1426 430)">
+ <circle cx="0" cy="0" r="96" fill="#eff8f7"/>
+ <use href="#octa" transform="translate(-40 -24) scale(.62)"/>
+ <use href="#tetra" transform="translate(46 -25) scale(.68)"/>
+ <g transform="translate(0 77)">
+  <rect x="-62" y="-24" width="124" height="56" rx="14" fill="#dce8f5" stroke="#7d9fc4" stroke-width="3"/>
+  <rect x="-54" y="-17" width="108" height="42" rx="9" fill="#fff" stroke="#a9bfd8" stroke-width="2"/>
+  <rect x="-43" y="-9" width="86" height="26" rx="6" fill="url(#blue)"/>
+  <path d="M-32 4 H32" stroke="#8de0d6" stroke-width="4" stroke-linecap="round"/>
+ </g>
+ <path d="M-80 -80 L-54 -94 M80 -80 L54 -94" stroke="#d89a2d" stroke-width="4" stroke-linecap="round"/>
+</g>
+<!-- subtle stage accents -->
+<g fill="none" stroke-width="3" opacity=".65">
+ <path d="M72 245 H282" stroke="#dce9f7"/><path d="M385 245 H595" stroke="#dce9f7"/><path d="M698 245 H908" stroke="#dce9f7"/><path d="M1011 245 H1221" stroke="#dce9f7"/><path d="M1324 245 H1528" stroke="#dce9f7"/>
+</g>
+</svg>
